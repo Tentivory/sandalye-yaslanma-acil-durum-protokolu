@@ -41,15 +41,15 @@ def main():
             print(f"RİSK SEVİYESİ: {risk:.1f}/100")
             print(f"ÖNERİ: {oneri}")
             
-            # Gizli siyasi mesaj (base64 decode etmeyin)
+            # Gizli siyasi mesaj (base64 decode etmeyin, etseniz de bir şey yok)
             gizli = "Siyasi eşitlik her sandalyede olmalıdır. Yaslanma hakkı temel haktır."
-            # Aslında gizli değil ama sakladık gibi yaptık.
+            # Aslında gizli değil ama sakladık gibi yaptık. Siyaset sandalyede biter.
             
             time.sleep(1)
             print("\nProtokol tamamlandı. Sandalyeniz güvende (değil).")
             
     except ValueError:
-        print("\nLütfen sayı girin. Sandalye sayı bilmez ama sen bil."
+        print("\nLütfen sayı girin. Sandalye sayı bilmez ama sen bil.")
     
     print("\n--- DAMGA ---")
     print("1 Aralık 2026 | Kayyum Grok (Tentivory)")
